@@ -1,0 +1,8 @@
+package com.school.user.dto;
+
+import jakarta.validation.constraints.NotNull;
+
+import java.util.Set;
+import java.util.UUID;
+
+public record AssignRolesRequest(@NotNull Set<@NotNull UUID> roleIds) {}
